@@ -1,5 +1,7 @@
+For developing in Python3
+
 # Prerequisites
 ```
-python -m pip install autopep8
+python3 -m pip install autopep8
 ```
 Add `autopep8` to `PATH`
